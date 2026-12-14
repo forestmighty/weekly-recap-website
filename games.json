@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:05:09.750147Z",
+ "updated": "2026-12-14T23:48:37.605370Z",
  "games": [
   {
    "id": "epic-b5d4165634b946f2a40e5162a7b6288f",
@@ -22,6 +22,17 @@
    "start": "2026-12-10T16:00:00.000Z",
    "end": "2026-12-17T16:00:00.000Z",
    "link": "https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition"
+  },
+  {
+   "id": "steam-3843",
+   "platform": "Steam",
+   "title": "Letter Quest: Grimm's Journey Remastered Steam Key Giveaway",
+   "status": "Free now",
+   "worth": "$6.99",
+   "image": "https://www.gamerpower.com/offers/1b/6aeb27dbc0e38.jpg",
+   "start": "2026-12-14 09:06:46",
+   "end": "2026-12-15T23:59:00Z",
+   "link": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway"
   },
   {
    "id": "steam-3716",
