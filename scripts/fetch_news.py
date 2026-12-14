@@ -20,12 +20,14 @@ out = {"updated": datetime.datetime.utcnow().isoformat() + "Z"}
 for key, feeds in FEEDS.items():
     items = []
     for name, url in feeds:
+        count = 0
         try:
             for it in read(url).iter("item"):
                 items.append({"source": name, "title": clean(it.findtext("title")),
                               "summary": clean(it.findtext("description")),
                               "link": (it.findtext("link") or "").strip()})
-                if len([i for i in items if i["source"] == name]) >= 2:
+                count += 1
+                if count >= 2:
                     break
         except Exception as e:
             print("skip", name, e)
