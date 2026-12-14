@@ -36,9 +36,11 @@ li.done{text-decoration:line-through;opacity:.5}ul.chk{list-style:none;padding:0
 .day{background:var(--bg);border-radius:8px;min-height:64px;padding:4px;font-size:12px;cursor:pointer;overflow:hidden}.day.today{outline:2px solid var(--acc)}.day.sel{background:color-mix(in srgb,var(--acc) 25%,var(--bg))}
 .dot{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:var(--acc);color:#fff;border-radius:4px;padding:0 3px;margin-top:2px;font-size:11px}
 .wk label{font-size:13px;margin-right:6px}.fr{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center}
+.wx{font-size:2.6rem;font-weight:800}.fc{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:8px;margin-top:14px}.fc div{background:var(--bg);border-radius:12px;padding:10px;text-align:center;font-size:14px}.fc b{display:block;font-size:13px;color:var(--mut)}
+.gimg{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:8px;background:var(--bg)}.gl{display:flex;gap:8px;align-items:center;margin-top:8px;font-size:14px;color:var(--mut)}
 </style></head><body>
 <div id="bar"></div>
-<nav><a href="#top">Start</a><a href="#news">News</a><a href="#science">Science</a><a href="#quiz">Quiz</a><a href="#plan">Planner</a><a href="#short">Short answer</a><a href="#story">Storyteller</a><a href="#next">Next week</a><button id="theme">◐</button></nav>
+<nav><a href="#top">Start</a><a href="#news">News</a><a href="#science">Science</a><a href="#weather">Weather</a><a href="#games">Free games</a><a href="#quiz">Quiz</a><a href="#plan">Planner</a><a href="#short">Short answer</a><a href="#story">Storyteller</a><a href="#next">Next week</a><button id="theme">◐</button></nav>
 
 <section id="top"><p class="tag">Weekly recap</p>
 <h1>Your week, <span class="grad">in one scroll.</span></h1>
@@ -48,6 +50,15 @@ li.done{text-decoration:line-through;opacity:.5}ul.chk{list-style:none;padding:0
 
 <section id="news"><h2>🌍 World & Money</h2><p class="sub">The big stories <span id="upd1"></span></p><div class="grid" id="newsGrid"><div class="card"><span class="tag">Economy</span><h3>Fed raises interest rates</h3><p>The Federal Reserve voted to raise rates at its December meeting.</p><a class="lnk" href="https://www.foxbusiness.com/economy/week-review-fed-hikes-rates-tesla-spacex-talks-collapse-shutdown-averted" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">Business</span><h3>Tesla and SpaceX end merger talks</h3><p>Tesla said in a Dec. 7 filing it called off the talks.</p><a class="lnk" href="https://www.foxbusiness.com/economy/week-review-fed-hikes-rates-tesla-spacex-talks-collapse-shutdown-averted" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">Washington</span><h3>Shutdown averted</h3><p>Trump signed a funding bill, avoiding a government shutdown.</p><a class="lnk" href="https://www.foxbusiness.com/economy/week-review-fed-hikes-rates-tesla-spacex-talks-collapse-shutdown-averted" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">Germany</span><h3>AfD forms a state government</h3><p>The first far-right state government in Germany since World War Two.</p><a class="lnk" href="https://nationsmap.com/news/this-week/" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">Tech policy</span><h3>Quantum export controls proposed</h3><p>The US proposed export licenses for certain quantum computing tech.</p><a class="lnk" href="https://techxplore.com/news/2026-12-impose-export-quantum-technology.html" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">Serbia</span><h3>Explosives factory blast</h3><p>A huge blast caused deaths and injured hundreds.</p><a class="lnk" href="https://nationsmap.com/news/this-week/" target="_blank" rel="noopener">Read more →</a></div></div></section>
 <section id="science"><h2>🔭 Science & Tech</h2><p class="sub">What researchers found <span id="upd2"></span></p><div class="grid" id="sciGrid"><div class="card"><span class="tag">Space</span><h3>First Nancy Roman telescope images</h3><p>NASA released the first images from the Roman Space Telescope.</p><a class="lnk" href="https://www.iflscience.com/first-images-from-nasas-nancy-roman-telescope-ai-agents-are-using-a-secret-language-and-much-more-this-week-85433" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">Space</span><h3>Possible exomoons in Orion</h3><p>JWST data show three candidate exomoons.</p><a class="lnk" href="https://www.iflscience.com/first-images-from-nasas-nancy-roman-telescope-ai-agents-are-using-a-secret-language-and-much-more-this-week-85433" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">AI</span><h3>“Neuralese”</h3><p>Microsoft's president warned some AI agents talk in a math language humans can't read.</p><a class="lnk" href="https://www.iflscience.com/first-images-from-nasas-nancy-roman-telescope-ai-agents-are-using-a-secret-language-and-much-more-this-week-85433" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">Math</span><h3>AI tackles hard math</h3><p>AI models are solving problems once reserved for humans.</p><a class="lnk" href="http://reuters.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-2026-12-12/" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">Health</span><h3>Candida auris rising</h3><p>The CDC calls the drug-resistant fungus an urgent threat.</p><a class="lnk" href="https://www.iflscience.com/first-images-from-nasas-nancy-roman-telescope-ai-agents-are-using-a-secret-language-and-much-more-this-week-85433" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">Biology</span><h3>Dog breeds are young</h3><p>New research says modern breeds emerged only in the past 1,000 years.</p><a class="lnk" href="https://www.iflscience.com/first-images-from-nasas-nancy-roman-telescope-ai-agents-are-using-a-secret-language-and-much-more-this-week-85433" target="_blank" rel="noopener">Read more →</a></div></div></section>
+
+<section id="weather"><h2>🌦️ Weather</h2><p class="sub">Live conditions and a 7-day forecast.</p>
+<div class="card show"><div class="fr"><input id="w_q" placeholder="Search a city..." style="flex:1;min-width:160px;background:var(--bg);color:var(--ink);border:1px solid var(--mut);border-radius:8px;padding:8px;font:inherit"><button class="btn" id="w_s" style="margin:0">Search</button><button class="btn" id="w_g" style="margin:0">📍 My location</button></div>
+<h3 id="w_n" style="margin-top:14px">Loading…</h3><div class="row"><span class="wx" id="w_t">–</span><span id="w_d" class="sub" style="margin:0"></span></div>
+<p class="sub" id="w_x" style="margin:6px 0 0"></p><div class="fc" id="w_f"></div></div></section>
+
+<section id="games"><h2>🎮 Free Games to Keep</h2><p class="sub">Epic and Steam giveaways. Claim before they expire. <span id="g_u"></span></p>
+<div class="row" style="margin-bottom:12px"><button class="btn" data-f="all" style="margin:0">All</button><button class="btn" data-f="Epic" style="margin:0">Epic</button><button class="btn" data-f="Steam" style="margin:0">Steam</button></div>
+<div class="grid" id="g_grid"><div class="card show"><p>No data yet. Run the "Update recap" action once to load free games.</p></div></div></section>
 
 <section id="quiz"><h2>🧠 SAT Practice Quiz</h2><p class="sub">5 English + 5 Math, new set daily. Score: <b id="sc">0</b>/<span id="tot">0</span></p><div id="qs"></div>
 <h3 style="margin-top:24px">✍️ Weekly reflection</h3><textarea id="ref" placeholder="What stood out to you this week? (saved on this device)"></textarea></section>
@@ -196,4 +207,38 @@ const fill=(id,items,u)=>{if(!items||!items.length)return;const g=document.getEl
 g.innerHTML=items.map(i=>`<div class="card show"><span class="tag">${esc(i.source)}</span><h3>${esc(i.title)}</h3><p>${esc(i.summary)}</p><a class="lnk" href="${esc(i.link)}" target="_blank" rel="noopener">Read more →</a></div>`).join('');
 document.getElementById(u).textContent='· updated '+new Date(d.updated).toLocaleString()};
 fill('newsGrid',d.news,'upd1');fill('sciGrid',d.science,'upd2')}).catch(()=>{});
+
+(()=>{const $=id=>document.getElementById(id);
+const WC={0:['☀️','Clear'],1:['🌤️','Mostly clear'],2:['⛅','Partly cloudy'],3:['☁️','Overcast'],45:['🌫️','Fog'],48:['🌫️','Fog'],51:['🌦️','Light drizzle'],53:['🌦️','Drizzle'],55:['🌧️','Heavy drizzle'],61:['🌧️','Light rain'],63:['🌧️','Rain'],65:['🌧️','Heavy rain'],66:['🌧️','Freezing rain'],67:['🌧️','Freezing rain'],71:['🌨️','Light snow'],73:['🌨️','Snow'],75:['❄️','Heavy snow'],77:['🌨️','Snow grains'],80:['🌦️','Showers'],81:['🌧️','Showers'],82:['⛈️','Heavy showers'],85:['🌨️','Snow showers'],86:['🌨️','Snow showers'],95:['⛈️','Thunderstorm'],96:['⛈️','Thunderstorm, hail'],99:['⛈️','Thunderstorm, hail']};
+const wc=c=>WC[c]||['🌡️','Unknown'];
+let loc;try{loc=JSON.parse(localStorage.getItem('wloc'))}catch(e){}
+loc=loc||{name:'Reading, Massachusetts',lat:42.5257,lon:-71.0953};
+async function load(){try{
+const u=`https://api.open-meteo.com/v1/forecast?latitude=${loc.lat}&longitude=${loc.lon}&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=auto`;
+const d=await (await fetch(u)).json(),c=d.current,[ic,tx]=wc(c.weather_code);
+$('w_n').textContent=loc.name;$('w_t').textContent=ic+' '+Math.round(c.temperature_2m)+'°F';$('w_d').textContent=tx;
+$('w_x').textContent=`Feels like ${Math.round(c.apparent_temperature)}°F · Humidity ${c.relative_humidity_2m}% · Wind ${Math.round(c.wind_speed_10m)} mph`;
+$('w_f').innerHTML=d.daily.time.map((t,i)=>{const day=new Date(t+'T12:00').toLocaleDateString('en-US',{weekday:'short'});
+return `<div><b>${i?day:'Today'}</b><span style="font-size:1.6rem">${wc(d.daily.weather_code[i])[0]}</span><br>${Math.round(d.daily.temperature_2m_max[i])}° / ${Math.round(d.daily.temperature_2m_min[i])}°<br><span class="when">💧 ${d.daily.precipitation_probability_max[i]??0}%</span></div>`}).join('');
+}catch(e){$('w_n').textContent='Weather unavailable (needs internet)'}}
+const set=l=>{loc=l;localStorage.setItem('wloc',JSON.stringify(l));load()};
+$('w_s').onclick=async()=>{const q=$('w_q').value.trim();if(!q)return;try{const r=await (await fetch('https://geocoding-api.open-meteo.com/v1/search?count=1&name='+encodeURIComponent(q))).json();
+if(r.results&&r.results[0]){const p=r.results[0];set({name:[p.name,p.admin1,p.country_code].filter(Boolean).join(', '),lat:p.latitude,lon:p.longitude})}else $('w_n').textContent='City not found'}catch(e){$('w_n').textContent='Search failed'}};
+$('w_q').onkeydown=e=>{if(e.key=='Enter')$('w_s').click()};
+$('w_g').onclick=()=>navigator.geolocation&&navigator.geolocation.getCurrentPosition(p=>set({name:'My location',lat:p.coords.latitude,lon:p.coords.longitude}));
+load()})();
+
+(()=>{let G=[],F='all',C=new Set(JSON.parse(localStorage.getItem('claimed')||'[]'));
+const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=s=>s?new Date(s).toLocaleDateString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}):'';
+function draw(){const g=document.getElementById('g_grid');const L=G.filter(x=>F=='all'||x.platform==F&&1).filter(x=>!x.end||new Date(x.end)>new Date());
+if(!L.length){g.innerHTML='<div class="card show"><p>No free games found right now.</p></div>';return}
+g.innerHTML=L.map(x=>`<div class="card show">${x.image?`<img class="gimg" loading="lazy" src="${esc(x.image)}" alt="">`:''}<span class="tag">${esc(x.platform)} · ${esc(x.status)}</span><h3>${esc(x.title)}</h3>
+<p>${x.worth?`Normally ${esc(x.worth)}. `:''}${x.status=='Coming soon'?'Starts '+fmt(x.start):x.end?'Ends '+fmt(x.end):'No end date listed'}</p>
+<a class="lnk" href="${esc(x.link)}" target="_blank" rel="noopener">Claim →</a>
+<label class="gl"><input type="checkbox" data-id="${esc(x.id)}" ${C.has(x.id)?'checked':''}> Claimed</label></div>`).join('');
+g.querySelectorAll('input').forEach(i=>i.onchange=()=>{i.checked?C.add(i.dataset.id):C.delete(i.dataset.id);localStorage.setItem('claimed',JSON.stringify([...C]))})}
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{F=b.dataset.f;draw()});
+fetch('games.json?'+Date.now()).then(r=>r.ok?r.json():null).then(d=>{if(!d||!d.games||!d.games.length)return;G=d.games;
+document.getElementById('g_u').textContent='· updated '+new Date(d.updated).toLocaleString();draw()}).catch(()=>{})})();
 </script></body></html>
