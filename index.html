@@ -1,16 +1,16 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Weekly Recap · Dec 7–13, 2026</title>
+<title>Weekly Recap</title>
 <style>
 :root{--bg:#0f1220;--card:#1a1f36;--ink:#eef0f8;--mut:#9aa3c7;--acc:#7c9cff;--ok:#4ade80;--bad:#f87171}
 .light{--bg:#f5f6fb;--card:#fff;--ink:#161a2e;--mut:#5b6385;--acc:#3b5bdb}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-snap-type:y proximity}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
 nav{position:fixed;top:0;left:0;right:0;display:flex;gap:6px;justify-content:center;align-items:center;padding:10px;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(8px);z-index:9;flex-wrap:wrap}
 nav a,nav button{color:var(--mut);text-decoration:none;font-size:14px;padding:6px 12px;border-radius:99px;border:0;background:none;cursor:pointer}
 nav a.on,nav a:hover,nav button:hover{color:var(--ink);background:var(--card)}
 #bar{position:fixed;top:0;left:0;height:3px;background:var(--acc);width:0;z-index:10}
-section{min-height:100vh;padding:90px 6vw 50px;scroll-snap-align:start;max-width:980px;margin:auto;display:flex;flex-direction:column;justify-content:center}
+section{min-height:100vh;padding:100px 6vw 50px;max-width:980px;margin:auto;display:flex;flex-direction:column;justify-content:center}
 h1{font-size:clamp(2.4rem,7vw,4.5rem);line-height:1.05;margin:0 0 12px}
 h2{font-size:2rem;margin:0 0 6px}.sub{color:var(--mut);margin:0 0 24px}
 .grad{background:linear-gradient(90deg,var(--acc),#c084fc);-webkit-background-clip:text;color:transparent}
@@ -24,42 +24,51 @@ h2{font-size:2rem;margin:0 0 6px}.sub{color:var(--mut);margin:0 0 24px}
 .exp{display:none;margin-top:8px;font-size:14px;color:var(--mut)}
 .big{font-size:2.4rem;font-weight:800;color:var(--acc)}
 textarea{width:100%;min-height:110px;border-radius:12px;border:0;padding:12px;background:var(--card);color:var(--ink);font:inherit}
+.card textarea{background:var(--bg)}
 .btn{margin-top:10px;padding:10px 18px;border:0;border-radius:10px;background:var(--acc);color:#fff;font-weight:700;cursor:pointer}
 li.done{text-decoration:line-through;opacity:.5}ul.chk{list-style:none;padding:0}ul.chk li{padding:8px 0;cursor:pointer}
-.lnk{display:inline-block;margin-top:10px;font-size:14px;color:var(--acc);text-decoration:none;font-weight:600}.lnk:hover{text-decoration:underline}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.pill{background:var(--bg);padding:6px 12px;border-radius:99px;font-size:14px}.timer{font-size:2rem;font-weight:800;color:var(--acc)}
+.lnk{display:inline-block;margin-top:10px;font-size:14px;color:var(--acc);text-decoration:none;font-weight:600}.lnk:hover{text-decoration:underline}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.pill{background:var(--bg);padding:6px 12px;border-radius:99px;font-size:14px}.timer{font-size:2rem;font-weight:800;color:var(--acc)}
+.pl input,.pl select{background:var(--bg);color:var(--ink);border:1px solid var(--mut);border-radius:8px;padding:8px;font:inherit;font-size:14px;max-width:100%}
+.pl ul{list-style:none;padding:0;margin:10px 0 0}.pl li{display:flex;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid color-mix(in srgb,var(--mut) 25%,transparent);font-size:15px}
+.pl li .x{margin-left:auto;background:none;border:0;color:var(--bad);cursor:pointer;font-size:16px}.pl li.dn span.t{text-decoration:line-through;opacity:.5}.when{color:var(--mut);font-size:13px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:10px}.cal .h{text-align:center;color:var(--mut);font-size:12px}
+.day{background:var(--bg);border-radius:8px;min-height:64px;padding:4px;font-size:12px;cursor:pointer;overflow:hidden}.day.today{outline:2px solid var(--acc)}.day.sel{background:color-mix(in srgb,var(--acc) 25%,var(--bg))}
+.dot{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:var(--acc);color:#fff;border-radius:4px;padding:0 3px;margin-top:2px;font-size:11px}
+.wk label{font-size:13px;margin-right:6px}.fr{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center}
 </style></head><body>
 <div id="bar"></div>
-<nav><a href="#top">Start</a><a href="#news">News</a><a href="#science">Science</a><a href="#quiz">Quiz</a><a href="#short">Short answer</a><a href="#story">Storyteller</a><a href="#next">Next week</a><button id="theme">◐</button></nav>
+<nav><a href="#top">Start</a><a href="#news">News</a><a href="#science">Science</a><a href="#quiz">Quiz</a><a href="#plan">Planner</a><a href="#short">Short answer</a><a href="#story">Storyteller</a><a href="#next">Next week</a><button id="theme">◐</button></nav>
 
-<section id="top"><p class="tag">Weekly recap · Dec 7 – Dec 13, 2026</p>
+<section id="top"><p class="tag">Weekly recap</p>
 <h1>Your week, <span class="grad">in one scroll.</span></h1>
-<p class="sub">News, science, an SAT quiz, short answers, a storytelling trainer and a look ahead. Keep scrolling ↓</p>
+<p class="sub">News, science, an SAT quiz, a planner, short answers, a storytelling trainer and a look ahead.</p>
 <div class="grid"><div class="card"><div class="big" id="d">–</div><p>days until Christmas</p></div>
 <div class="card"><div class="big">10</div><p>SAT practice questions</p></div></div></section>
 
-<section id="news"><h2>🌍 World & Money</h2><p class="sub">The big stories <span id="upd1"></span></p><div class="grid" id="newsGrid">
-<div class="card"><span class="tag">Economy</span><h3>Fed raises interest rates</h3><p>The Federal Reserve voted to raise rates at its December meeting amid affordability concerns.</p><a class="lnk" href="https://www.foxbusiness.com/economy/week-review-fed-hikes-rates-tesla-spacex-talks-collapse-shutdown-averted" target="_blank" rel="noopener">Read more →</a></div>
-<div class="card"><span class="tag">Business</span><h3>Tesla and SpaceX end merger talks</h3><p>Tesla said in a Dec. 7 filing it called off months-long talks that would have been the largest merger ever.</p><a class="lnk" href="https://www.foxbusiness.com/economy/week-review-fed-hikes-rates-tesla-spacex-talks-collapse-shutdown-averted" target="_blank" rel="noopener">Read more →</a></div>
-<div class="card"><span class="tag">Washington</span><h3>Shutdown averted</h3><p>Trump signed a funding bill, avoiding a government shutdown.</p><a class="lnk" href="https://www.foxbusiness.com/economy/week-review-fed-hikes-rates-tesla-spacex-talks-collapse-shutdown-averted" target="_blank" rel="noopener">Read more →</a></div>
-<div class="card"><span class="tag">Germany</span><h3>AfD forms a state government</h3><p>The first far-right state government in Germany since World War Two.</p><a class="lnk" href="https://nationsmap.com/news/this-week/" target="_blank" rel="noopener">Read more →</a></div>
-<div class="card"><span class="tag">Tech policy</span><h3>Quantum export controls proposed</h3><p>The Commerce Department proposed export licenses for certain quantum computing tech.</p><a class="lnk" href="https://techxplore.com/news/2026-12-impose-export-quantum-technology.html" target="_blank" rel="noopener">Read more →</a></div>
-<div class="card"><span class="tag">Serbia</span><h3>Explosives factory blast</h3><p>A huge blast caused deaths and injured hundreds.</p><a class="lnk" href="https://nationsmap.com/news/this-week/" target="_blank" rel="noopener">Read more →</a></div></div></section>
+<section id="news"><h2>🌍 World & Money</h2><p class="sub">The big stories <span id="upd1"></span></p><div class="grid" id="newsGrid"><div class="card"><span class="tag">Economy</span><h3>Fed raises interest rates</h3><p>The Federal Reserve voted to raise rates at its December meeting.</p><a class="lnk" href="https://www.foxbusiness.com/economy/week-review-fed-hikes-rates-tesla-spacex-talks-collapse-shutdown-averted" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">Business</span><h3>Tesla and SpaceX end merger talks</h3><p>Tesla said in a Dec. 7 filing it called off the talks.</p><a class="lnk" href="https://www.foxbusiness.com/economy/week-review-fed-hikes-rates-tesla-spacex-talks-collapse-shutdown-averted" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">Washington</span><h3>Shutdown averted</h3><p>Trump signed a funding bill, avoiding a government shutdown.</p><a class="lnk" href="https://www.foxbusiness.com/economy/week-review-fed-hikes-rates-tesla-spacex-talks-collapse-shutdown-averted" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">Germany</span><h3>AfD forms a state government</h3><p>The first far-right state government in Germany since World War Two.</p><a class="lnk" href="https://nationsmap.com/news/this-week/" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">Tech policy</span><h3>Quantum export controls proposed</h3><p>The US proposed export licenses for certain quantum computing tech.</p><a class="lnk" href="https://techxplore.com/news/2026-12-impose-export-quantum-technology.html" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">Serbia</span><h3>Explosives factory blast</h3><p>A huge blast caused deaths and injured hundreds.</p><a class="lnk" href="https://nationsmap.com/news/this-week/" target="_blank" rel="noopener">Read more →</a></div></div></section>
+<section id="science"><h2>🔭 Science & Tech</h2><p class="sub">What researchers found <span id="upd2"></span></p><div class="grid" id="sciGrid"><div class="card"><span class="tag">Space</span><h3>First Nancy Roman telescope images</h3><p>NASA released the first images from the Roman Space Telescope.</p><a class="lnk" href="https://www.iflscience.com/first-images-from-nasas-nancy-roman-telescope-ai-agents-are-using-a-secret-language-and-much-more-this-week-85433" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">Space</span><h3>Possible exomoons in Orion</h3><p>JWST data show three candidate exomoons.</p><a class="lnk" href="https://www.iflscience.com/first-images-from-nasas-nancy-roman-telescope-ai-agents-are-using-a-secret-language-and-much-more-this-week-85433" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">AI</span><h3>“Neuralese”</h3><p>Microsoft's president warned some AI agents talk in a math language humans can't read.</p><a class="lnk" href="https://www.iflscience.com/first-images-from-nasas-nancy-roman-telescope-ai-agents-are-using-a-secret-language-and-much-more-this-week-85433" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">Math</span><h3>AI tackles hard math</h3><p>AI models are solving problems once reserved for humans.</p><a class="lnk" href="http://reuters.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-2026-12-12/" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">Health</span><h3>Candida auris rising</h3><p>The CDC calls the drug-resistant fungus an urgent threat.</p><a class="lnk" href="https://www.iflscience.com/first-images-from-nasas-nancy-roman-telescope-ai-agents-are-using-a-secret-language-and-much-more-this-week-85433" target="_blank" rel="noopener">Read more →</a></div><div class="card"><span class="tag">Biology</span><h3>Dog breeds are young</h3><p>New research says modern breeds emerged only in the past 1,000 years.</p><a class="lnk" href="https://www.iflscience.com/first-images-from-nasas-nancy-roman-telescope-ai-agents-are-using-a-secret-language-and-much-more-this-week-85433" target="_blank" rel="noopener">Read more →</a></div></div></section>
 
-<section id="science"><h2>🔭 Science & Tech</h2><p class="sub">What researchers found <span id="upd2"></span></p><div class="grid" id="sciGrid">
-<div class="card"><span class="tag">Space</span><h3>First Nancy Roman telescope images</h3><p>NASA released the first images from the Roman Space Telescope, including the Orion Nebula.</p><a class="lnk" href="https://www.iflscience.com/first-images-from-nasas-nancy-roman-telescope-ai-agents-are-using-a-secret-language-and-much-more-this-week-85433" target="_blank" rel="noopener">Read more →</a></div>
-<div class="card"><span class="tag">Space</span><h3>Possible exomoons in Orion</h3><p>JWST data show three candidate exomoons that could be the first confirmed.</p><a class="lnk" href="https://www.iflscience.com/first-images-from-nasas-nancy-roman-telescope-ai-agents-are-using-a-secret-language-and-much-more-this-week-85433" target="_blank" rel="noopener">Read more →</a></div>
-<div class="card"><span class="tag">AI</span><h3>“Neuralese”</h3><p>Microsoft's president warned some AI agents talk in a math language humans can't read.</p><a class="lnk" href="https://www.iflscience.com/first-images-from-nasas-nancy-roman-telescope-ai-agents-are-using-a-secret-language-and-much-more-this-week-85433" target="_blank" rel="noopener">Read more →</a></div>
-<div class="card"><span class="tag">Math</span><h3>AI tackles hard math</h3><p>Reuters reports AI models are solving problems once reserved for humans.</p><a class="lnk" href="http://reuters.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-2026-12-12/" target="_blank" rel="noopener">Read more →</a></div>
-<div class="card"><span class="tag">Health</span><h3>Candida auris rising</h3><p>The CDC calls the drug-resistant fungus an urgent threat as US cases rise.</p><a class="lnk" href="https://www.iflscience.com/first-images-from-nasas-nancy-roman-telescope-ai-agents-are-using-a-secret-language-and-much-more-this-week-85433" target="_blank" rel="noopener">Read more →</a></div>
-<div class="card"><span class="tag">Biology</span><h3>Dog breeds are young</h3><p>New research says modern breeds emerged only in the past 1,000 years.</p><a class="lnk" href="https://www.iflscience.com/first-images-from-nasas-nancy-roman-telescope-ai-agents-are-using-a-secret-language-and-much-more-this-week-85433" target="_blank" rel="noopener">Read more →</a></div></div></section>
-
-<section id="quiz"><h2>🧠 SAT Practice Quiz</h2><p class="sub">5 English + 5 Math. Score: <b id="sc">0</b>/<span id="tot">0</span></p><div id="qs"></div>
+<section id="quiz"><h2>🧠 SAT Practice Quiz</h2><p class="sub">5 English + 5 Math, new set daily. Score: <b id="sc">0</b>/<span id="tot">0</span></p><div id="qs"></div>
 <h3 style="margin-top:24px">✍️ Weekly reflection</h3><textarea id="ref" placeholder="What stood out to you this week? (saved on this device)"></textarea></section>
+
+<section id="plan" class="pl"><h2>🗓️ Planner</h2><p class="sub">To-dos, a daily schedule and a calendar with repeating events. Saved on this device.</p>
+<div class="grid">
+<div class="card show"><h3>✅ To-do list</h3>
+<div class="fr"><input id="p_t" placeholder="Add a task..." style="flex:1;min-width:140px"><input type="date" id="p_td"><input type="time" id="p_tt"><button class="btn" id="p_ta" style="margin:0">Add</button></div><ul id="p_tl"></ul></div>
+<div class="card show"><h3>⏰ Schedule for <input type="date" id="p_sd"></h3><p class="sub" style="margin:4px 0 0">Events and dated tasks for that day.</p><ul id="p_sl"></ul></div></div>
+<div class="card show" style="margin-top:14px"><div class="fr" style="justify-content:space-between"><h3 style="margin:0" id="p_ml"></h3><div><button class="btn" id="p_pv" style="margin:0">‹</button> <button class="btn" id="p_to" style="margin:0">Today</button> <button class="btn" id="p_nx" style="margin:0">›</button></div></div>
+<div class="cal" id="p_cal"></div>
+<h3 style="margin-top:18px">➕ Add an event</h3>
+<div class="fr"><input id="p_et" placeholder="e.g. Scouts" style="flex:1;min-width:140px"><input type="date" id="p_ed"><input type="time" id="p_etm"></div>
+<div class="fr"><select id="p_er"><option value="none">Does not repeat</option><option value="daily">Every day</option><option value="weekly">Every week</option><option value="monthly">Every month</option></select>
+<span class="wk" id="p_wk" style="display:none"></span><label class="when">Until (optional) <input type="date" id="p_eu"></label><button class="btn" id="p_ea" style="margin:0">Add event</button></div>
+<ul id="p_el"></ul></div></section>
 
 <section id="short"><h2>✏️ Short Answer</h2><p class="sub">Write 2–4 sentences, then check your answer.</p><div id="sa"></div></section>
 
 <section id="story"><h2>📖 Storyteller Trainer</h2><p class="sub">Spin a prompt, set a timer, and write a short story.</p>
-<div class="card" style="opacity:1;transform:none">
+<div class="card show">
 <div class="row"><span class="pill" id="pc">Character</span><span class="pill" id="ps">Setting</span><span class="pill" id="pk">Conflict</span></div>
 <div class="row" style="margin-top:12px"><button class="btn" id="spin">🎲 New prompt</button><button class="btn" id="go">▶ Start 5:00</button><span class="timer" id="tm">5:00</span></div>
 <textarea id="st" style="margin-top:12px;min-height:180px" placeholder="Start your story here..."></textarea>
@@ -77,16 +86,16 @@ const Q=[
 ["English 3: The experiment failed. ___, the team gained useful data.",["Therefore","Nevertheless","Similarly"],1,"The second sentence contrasts with the first."],
 ["English 4: Her argument was cogent, persuading even skeptics. 'Cogent' most nearly means:",["convincing","lengthy","emotional"],0,"It persuaded skeptics, so it was convincing."],
 ["English 5: Neither the coach nor the players ___ ready.",["was","were","is"],1,"The verb agrees with the nearer subject, 'players'."],
-["Math 1: If 2(x − 3) = 14, what is x?",["8","10","17"],1,"x − 3 = 7, so x = 10."],
-["Math 2: Which line is parallel to y = 2x + 3 and passes through (0, 5)?",["y = 2x + 5","y = −2x + 5","y = 0.5x + 5"],0,"Parallel lines share slope 2; the y-intercept is 5."],
-["Math 3: What is the sum of the solutions of x² − 5x + 6 = 0?",["5","6","−5"],0,"The solutions are 2 and 3, and they sum to 5."],
-["Math 4: A $80 jacket is 25% off. What is the sale price?",["$55","$60","$65"],1,"25% of 80 is 20, and 80 − 20 = 60."],
-["Math 5: The mean of four numbers is 12. Three are 10, 12 and 14. What is the fourth?",["10","12","14"],1,"Total is 48; 48 − 36 = 12."],
 ["English 6: Which choice is the most concise?",["due to the fact that","because","on account of the fact that"],1,"'Because' says the same thing in fewer words."],
 ["English 7: The scientist's tone was dispassionate. 'Dispassionate' most nearly means:",["unemotional","angry","hesitant"],0,"It means free from strong emotion."],
 ["English 8: The ___ toys were scattered across the floor.",["childrens'","children's","childrens"],1,"'Children' is already plural, so add 's."],
 ["English 9: After the game ___ we went for pizza.",["(no punctuation)",", (comma)","; (semicolon)"],1,"Use a comma after an introductory phrase."],
 ["English 10: The team celebrated ___ victory.",["its","it's","theirs"],0,"'Its' is the possessive; 'it's' means 'it is'."],
+["Math 1: If 2(x − 3) = 14, what is x?",["8","10","17"],1,"x − 3 = 7, so x = 10."],
+["Math 2: Which line is parallel to y = 2x + 3 and passes through (0, 5)?",["y = 2x + 5","y = −2x + 5","y = 0.5x + 5"],0,"Parallel lines share slope 2; the y-intercept is 5."],
+["Math 3: What is the sum of the solutions of x² − 5x + 6 = 0?",["5","6","−5"],0,"The solutions are 2 and 3, and they sum to 5."],
+["Math 4: A $80 jacket is 25% off. What is the sale price?",["$55","$60","$65"],1,"25% of 80 is 20, and 80 − 20 = 60."],
+["Math 5: The mean of four numbers is 12. Three are 10, 12 and 14. What is the fourth?",["10","12","14"],1,"Total is 48; 48 − 36 = 12."],
 ["Math 6: If f(x) = 3x² − 2, what is f(2)?",["10","12","4"],0,"3(4) − 2 = 10."],
 ["Math 7: A right triangle has legs 6 and 8. What is the hypotenuse?",["9","10","14"],1,"6² + 8² = 100, so the hypotenuse is 10."],
 ["Math 8: If x + y = 10 and x − y = 2, what is x?",["4","6","8"],1,"Adding the equations gives 2x = 12, so x = 6."],
@@ -95,44 +104,91 @@ const Q=[
 function rng(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 const seed=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5),R=rng(seed);
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const ALL=Q.slice();Q.length=0;
-shuf(ALL.filter(q=>q[0].startsWith('English'))).slice(0,5).forEach(q=>Q.push(q));
-shuf(ALL.filter(q=>q[0].startsWith('Math'))).slice(0,5).forEach(q=>Q.push(q));
-Q.forEach(q=>{q[0]=q[0].replace(/^(English|Math) \d+: /,(m,s)=>s+': ')});
+const ALL=Q.slice(),QS=[];
+shuf(ALL.filter(q=>q[0].startsWith('English'))).slice(0,5).forEach(q=>QS.push(q));
+shuf(ALL.filter(q=>q[0].startsWith('Math'))).slice(0,5).forEach(q=>QS.push(q));
+QS.forEach(q=>{q[0]=q[0].replace(/^(English|Math) \d+: /,(m,s)=>s+': ')});
 let s=0,t=0;const qs=document.getElementById('qs');
-Q.forEach((q,i)=>{const c=document.createElement('div');c.className='card';c.style.marginBottom='12px';
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('show')),{threshold:.15});
+QS.forEach((q,i)=>{const c=document.createElement('div');c.className='card';c.style.marginBottom='12px';
 c.innerHTML=`<h3>${i+1}. ${q[0]}</h3>`+q[1].map((o,j)=>`<button class="opt" data-j="${j}">${o}</button>`).join('')+`<div class="exp">${q[3]}</div>`;
 c.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(c.dataset.d)return;c.dataset.d=1;t++;const j=+b.dataset.j;
 if(j==q[2]){s++;b.classList.add('right')}else{b.classList.add('wrong');c.querySelectorAll('.opt')[q[2]].classList.add('right')}
 c.querySelector('.exp').style.display='block';sc.textContent=s;tot.textContent=t});qs.appendChild(c)});
-const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('show')),{threshold:.15});
 document.querySelectorAll('.card').forEach(c=>io.observe(c));
 const bar=document.getElementById('bar');addEventListener('scroll',()=>{bar.style.width=scrollY/(document.body.scrollHeight-innerHeight)*100+'%';
 let cur='top';document.querySelectorAll('section').forEach(x=>{if(x.getBoundingClientRect().top<innerHeight/2)cur=x.id});
 document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash=='#'+cur))});
-const n=new Date(),x=new Date(2026,11,25);d.textContent=Math.max(0,Math.ceil((x-n)/864e5));
+const n=new Date(),x=new Date(n.getFullYear(),11,25);d.textContent=Math.max(0,Math.ceil((x-n)/864e5));
 document.getElementById('theme').onclick=()=>document.body.parentElement.classList.toggle('light');
 document.querySelectorAll('#todo li').forEach(l=>l.onclick=()=>l.classList.toggle('done'));
 ref.value=localStorage.getItem('ref')||'';ref.oninput=()=>localStorage.setItem('ref',ref.value);
 
 const SA=[["Why might a central bank raise interest rates, and who can be hurt by it?",["inflation","borrow","spend","prices","loan"],"Raising rates makes borrowing more expensive, which slows spending and helps cool inflation. Borrowers such as homebuyers and businesses can be hurt."],
-["Explain why astronomers are excited about possible exomoons.",["moon","planet","life","first","orbit"],"No exomoon has been confirmed yet, so a first confirmation would show moons exist around planets beyond our solar system and help us understand how planets form."],
+["Explain why astronomers are excited about possible exomoons.",["moon","planet","life","first","orbit"],"No exomoon has been confirmed yet, so a first confirmation would show moons exist around planets beyond our solar system."],
 ["Rewrite in a stronger way: 'The thing was really very good.' Then say what you changed.",["specific","vague","precise","word"],"Example: 'The film was gripping.' I replaced vague words with a precise one and cut filler like 'really very'."]];
 const sa=document.getElementById('sa');
 SA.forEach((q,i)=>{const c=document.createElement('div');c.className='card';c.style.margin='0 0 12px';
-c.innerHTML=`<h3>${i+1}. ${q[0]}</h3><textarea id="sa${i}"></textarea><button class="btn">Check</button><div class="exp"></div>`;
+c.innerHTML=`<h3>${i+1}. ${q[0]}</h3><textarea></textarea><button class="btn">Check</button><div class="exp"></div>`;
 const ta=c.querySelector('textarea');ta.value=localStorage.getItem('sa'+i)||'';ta.oninput=()=>localStorage.setItem('sa'+i,ta.value);
 c.querySelector('button').onclick=()=>{const v=ta.value.toLowerCase();const hit=q[1].filter(k=>v.includes(k));const e=c.querySelector('.exp');e.style.display='block';
 e.innerHTML=`<b>Key ideas you covered: ${hit.length}/${q[1].length}</b> (${hit.join(', ')||'none yet'})<br>Sample answer: ${q[2]}`};
 sa.appendChild(c);io.observe(c)});
 const CH=["a nervous student","a retired astronaut","a lighthouse keeper","a street musician","a robot chef"],SE=["during a blackout","on the last train home","at a school science fair","in a town where it never stops raining","on a quiet mountain trail"],CF=["must keep a secret","loses something important","has until midnight to fix a mistake","meets someone they thought was gone","has to choose between two friends"];
 const pick=a=>a[Math.floor(Math.random()*a.length)];
-function spin(){pc.textContent=pick(CH);ps.textContent=pick(SE);pk.textContent=pick(CF)}spin();spin_=document.getElementById('spin');spin_.onclick=spin;
+function spin(){pc.textContent=pick(CH);ps.textContent=pick(SE);pk.textContent=pick(CF)}spin();document.getElementById('spin').onclick=spin;
 let left=300,iv;const show=()=>{tm.textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0')};
 go.onclick=()=>{clearInterval(iv);left=300;show();iv=setInterval(()=>{left--;show();if(left<=0){clearInterval(iv);tm.textContent='Time!'}},1000)};
 st.value=localStorage.getItem('story')||'';const cnt=()=>wc.textContent=(st.value.trim().match(/\S+/g)||[]).length;cnt();
 st.oninput=()=>{localStorage.setItem('story',st.value);cnt()};
 document.querySelectorAll('#sc2 li').forEach(l=>l.onclick=()=>l.classList.toggle('done'));
+
+(()=>{const $=id=>document.getElementById(id);
+const L=k=>{try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(e){return[]}};
+let todos=L('todos'),evs=L('evs');const save=()=>{localStorage.setItem('todos',JSON.stringify(todos));localStorage.setItem('evs',JSON.stringify(evs))};
+const fmt=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const parse=s=>{const[a,b,c]=s.split('-').map(Number);return new Date(a,b-1,c)};
+const DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const tl12=t=>{if(!t)return'All day';let[a,b]=t.split(':').map(Number);return(a%12||12)+':'+String(b).padStart(2,'0')+' '+(a<12?'AM':'PM')};
+const el=(tag,txt,cls)=>{const e=document.createElement(tag);if(txt!=null)e.textContent=txt;if(cls)e.className=cls;return e};
+let view=new Date();view.setDate(1);let sel=fmt(new Date());$('p_sd').value=sel;$('p_ed').value=sel;
+DN.forEach((d,i)=>{const l=el('label');const c=el('input');c.type='checkbox';c.value=i;l.append(c,' '+d[0]);l.title=d;$('p_wk').appendChild(l)});
+$('p_er').onchange=()=>$('p_wk').style.display=$('p_er').value=='weekly'?'inline':'none';
+function occurs(e,ds){if(ds<e.date||(e.until&&ds>e.until))return false;const d=parse(ds);
+if(e.rep=='none')return ds==e.date;if(e.rep=='daily')return true;if(e.rep=='weekly')return e.days.includes(d.getDay());if(e.rep=='monthly')return d.getDate()==parse(e.date).getDate();return false}
+const repText=e=>e.rep=='none'?'one time':e.rep=='weekly'?'every '+e.days.map(i=>DN[i]).join(', '):e.rep=='daily'?'every day':'monthly';
+function render(){
+const tlist=$('p_tl');tlist.innerHTML='';
+[...todos.keys()].sort((a,b)=>(todos[a].done-todos[b].done)||((todos[a].date||'9')+(todos[a].time||'')).localeCompare((todos[b].date||'9')+(todos[b].time||''))).forEach(i=>{const t=todos[i];
+const li=el('li',null,t.done?'dn':'');const c=el('input');c.type='checkbox';c.checked=t.done;c.onchange=()=>{t.done=c.checked;save();render()};
+const s=el('span',t.text,'t');const w=el('span',(t.date?t.date.slice(5)+' ':'')+(t.time?tl12(t.time):''),'when');
+const x=el('button','✕','x');x.onclick=()=>{todos.splice(i,1);save();render()};li.append(c,s,w,x);tlist.appendChild(li)});
+if(!todos.length)tlist.appendChild(el('li','Nothing yet. Add your first task!','when'));
+const items=[];evs.forEach(e=>{if(occurs(e,sel))items.push({time:e.time,text:e.title,kind:'📌'})});
+todos.forEach(t=>{if(t.date==sel)items.push({time:t.time,text:t.text,kind:t.done?'✅':'☐'})});
+items.sort((a,b)=>(a.time||'').localeCompare(b.time||''));
+const sl=$('p_sl');sl.innerHTML='';items.forEach(i=>{const li=el('li');li.append(el('span',tl12(i.time),'when'),el('span',i.kind+' '+i.text));sl.appendChild(li)});
+if(!items.length)sl.appendChild(el('li','Nothing scheduled.','when'));
+$('p_ml').textContent=view.toLocaleString('default',{month:'long',year:'numeric'});
+const cal=$('p_cal');cal.innerHTML='';DN.forEach(d=>cal.appendChild(el('div',d,'h')));
+for(let i=0;i<view.getDay();i++)cal.appendChild(el('div'));
+const n=new Date(view.getFullYear(),view.getMonth()+1,0).getDate(),today=fmt(new Date());
+for(let d=1;d<=n;d++){const ds=fmt(new Date(view.getFullYear(),view.getMonth(),d));const c=el('div',null,'day'+(ds==today?' today':'')+(ds==sel?' sel':''));
+c.appendChild(el('b',d));const es=evs.filter(e=>occurs(e,ds));es.slice(0,2).forEach(e=>c.appendChild(el('span',e.title,'dot')));
+if(es.length>2)c.appendChild(el('span','+'+(es.length-2)+' more','when'));
+c.onclick=()=>{sel=ds;$('p_sd').value=ds;render()};cal.appendChild(c)}
+const e2=$('p_el');e2.innerHTML='';evs.forEach((e,i)=>{const li=el('li');li.append(el('span',e.title),el('span',repText(e)+' · '+tl12(e.time)+' · from '+e.date,'when'));
+const x=el('button','✕','x');x.onclick=()=>{evs.splice(i,1);save();render()};li.appendChild(x);e2.appendChild(li)});
+}
+$('p_ta').onclick=()=>{const v=$('p_t').value.trim();if(!v)return;todos.push({text:v,date:$('p_td').value,time:$('p_tt').value,done:false});$('p_t').value='';save();render()};
+$('p_t').onkeydown=e=>{if(e.key=='Enter')$('p_ta').click()};
+$('p_ea').onclick=()=>{const t=$('p_et').value.trim(),d=$('p_ed').value;if(!t||!d)return;const rep=$('p_er').value;
+let days=[...$('p_wk').querySelectorAll('input:checked')].map(c=>+c.value);if(rep=='weekly'&&!days.length)days=[parse(d).getDay()];
+evs.push({title:t,date:d,time:$('p_etm').value,rep,days,until:$('p_eu').value});$('p_et').value='';save();render()};
+$('p_sd').onchange=()=>{if($('p_sd').value){sel=$('p_sd').value;const d=parse(sel);view=new Date(d.getFullYear(),d.getMonth(),1);render()}};
+$('p_pv').onclick=()=>{view.setMonth(view.getMonth()-1);render()};$('p_nx').onclick=()=>{view.setMonth(view.getMonth()+1);render()};
+$('p_to').onclick=()=>{view=new Date();view.setDate(1);sel=fmt(new Date());$('p_sd').value=sel;render()};
+render()})();
 
 fetch('news.json?'+Date.now()).then(r=>r.ok?r.json():null).then(d=>{if(!d)return;
 const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
