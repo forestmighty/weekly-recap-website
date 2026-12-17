@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-16T20:32:28.259885Z",
+ "updated": "2026-12-17T03:48:43.353225Z",
  "news": [
   {
    "source": "BBC World",
-   "title": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
   },
@@ -15,41 +15,47 @@
   },
   {
    "source": "NPR",
-   "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-   "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail"
+   "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+   "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support"
   },
   {
    "source": "NPR",
-   "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
-   "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy majorities.",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house"
+   "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
+   "summary": "The House ethics committee has recommended the Texas Democrat face a censure vote after concluding he took hundreds of thousands of dollars in \"impermissible payments\" from foreign entities.",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee"
   },
   {
    "source": "BBC Business",
-   "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-   "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-   "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss"
+   "title": "Interest rate vote on knife-edge ahead of decision",
+   "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Business",
-   "title": "What is happening to UK prices?",
-   "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-   "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss"
+   "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+   "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+   "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss"
   }
  ],
  "science": [
   {
    "source": "Phys.org",
-   "title": "From cattle dung to industrial chemicals? A cobalt catalyst could help bridge the gap",
-   "summary": "What if the gas produced from cattle dung and agricultural waste could do more than fuel a cooking stove? Biogas (mainly methane and carbon dioxide) is commonly used for cooking and heating. Through a process called biog...",
-   "link": "https://phys.org/news/2026-12-cattle-dung-industrial-chemicals-cobalt.html"
+   "title": "AI helps map 180 million acres of Western Canada to test farming practices",
+   "summary": "At the University of Saskatchewan (USask), researchers at the Nutrien Digital Agriculture Centre are mapping 180 million acres (73 million hectares) of Western Canada in increments of just three meters (10 feet). They're...",
+   "link": "https://phys.org/news/2026-12-ai-million-acres-western-canada.html"
   },
   {
    "source": "Phys.org",
-   "title": "Heat waves and low river flows increasingly coincide across parts of Europe",
-   "summary": "Hot summers and low water levels in rivers are becoming increasingly common in Europe, as last summer also demonstrated. A study by researchers at the Climate Service Center Germany (GERICS), an institution of the Helmho...",
-   "link": "https://phys.org/news/2026-12-river-coincide-europe.html"
+   "title": "Scientists reveal supramolecular basis for how light energy may spill between photosystems",
+   "summary": "When sunlight is captured for photosynthesis, some of that energy can \"spill over\" from one part of the photosynthetic machinery to another. By showing how these two parts are arranged in three different organisms, a new...",
+   "link": "https://phys.org/news/2026-12-scientists-reveal-supramolecular-basis-energy.html"
+  },
+  {
+   "source": "BBC Science",
+   "title": "2026 will be warmest year ever for UK, Met Office says",
+   "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
+   "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Science",
@@ -58,21 +64,15 @@
    "link": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "source": "BBC Science",
-   "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-   "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-   "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "source": "BBC Tech",
-   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "summary": "It comes as Microsoft boss Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+   "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Tech",
    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-   "summary": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+   "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
    "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
   }
  ]
