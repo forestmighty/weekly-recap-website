@@ -1,17 +1,23 @@
 {
- "updated": "2026-12-17T21:36:28.119634Z",
+ "updated": "2026-12-18T03:02:47.960337Z",
  "news": [
   {
    "source": "BBC World",
-   "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-   "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-   "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+   "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC World",
-   "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-   "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-   "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
+   "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+   "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+   "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "NPR",
+   "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+   "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay.",
+   "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
   },
   {
    "source": "NPR",
@@ -20,36 +26,36 @@
    "link": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
   },
   {
-   "source": "NPR",
-   "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-   "summary": "Commerce Secretary Howard Lutnick faced difficult questions from the Senate Banking Committee in a hearing that questioned his ties to Nvidia and the tech giant's chips subverting export controls.",
-   "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
+   "source": "BBC Business",
+   "title": "Why some cyclists run red lights - and what could stop them",
+   "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Business",
-   "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-   "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "source": "BBC Business",
-   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-   "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
+   "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+   "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+   "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
   }
  ],
  "science": [
   {
    "source": "Phys.org",
-   "title": "Social spiders defy expectations by mutating half as fast as their solitary cousins",
-   "summary": "When a spider species takes up social life, its genome puts on the brakes. An international team led by researchers at Aarhus University has measured how often new mutations arise in seven species of Stegodyphus spiders—...",
-   "link": "https://phys.org/news/2026-12-social-spiders-defy-mutating-fast.html"
+   "title": "There's no way to 'de‑extinct' lost species—and it distracts from the urgency of saving living ones",
+   "summary": "This week's announcement that U.S. biotech company Colossal Biosciences is setting up operations in New Zealand to focus on \"resurrecting\" the moa was again accompanied by promises that reviving long-lost species could h...",
+   "link": "https://phys.org/news/2026-12-deextinct-lost-species-distracts-urgency.html"
   },
   {
    "source": "Phys.org",
-   "title": "Rhode Islanders report persistent affordability challenges, growing food insecurity",
-   "summary": "Eight years of surveys asking Rhode Islanders about the conditions that shape their health and well-being continue to reveal concerns about the cost of everyday life, with little recent improvement in how residents perce...",
-   "link": "https://phys.org/news/2026-12-rhode-islanders-persistent-food-insecurity.html"
+   "title": "What actually prevents school gun violence? Public health research points beyond door locks and security cameras",
+   "summary": "Firearms are the leading cause of death among children and teens in the U.S. Since the 1999 mass shooting at Columbine High School in Colorado, nearly 400,000 students in kindergarten through 12th grade have been exposed...",
+   "link": "https://phys.org/news/2026-12-school-gun-violence-health-door.html"
+  },
+  {
+   "source": "BBC Science",
+   "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+   "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
+   "link": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Science",
@@ -58,22 +64,16 @@
    "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "source": "BBC Science",
-   "title": "Five countries first to receive cash from UN loss and damage climate fund",
-   "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-   "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+   "source": "BBC Tech",
+   "title": "Crypto thefts soar past $9bn to new high, researchers say",
+   "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+   "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Tech",
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "source": "BBC Tech",
-   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-   "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
