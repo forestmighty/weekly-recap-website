@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-19T16:12:28.686701Z",
+ "updated": "2026-12-19T20:40:50.413912Z",
  "news": [
   {
    "source": "BBC World",
    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+   "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC World",
-   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-   "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-   "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+   "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+   "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+   "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "NPR",
@@ -41,27 +41,27 @@
  "science": [
   {
    "source": "Phys.org",
-   "title": "Should you save the best for last? Not always, according to psychology",
-   "summary": "Anyone who has ever tried to organize a group trip will recognize the challenge: How do you keep everyone happy and engaged from start to finish? Let's say you're going to Barcelona. Do you kick things off with a blockbu...",
-   "link": "https://phys.org/news/2026-12-psychology.html"
+   "title": "New shrew found hiding out in the Rockies",
+   "summary": "All of 3 inches (7.6 centimeters) from nose to rump and lighter than a nickel, a tiny new species of shrew has been found in the southern Rocky Mountains, the first land mammal discovered in the United States in nearly n...",
+   "link": "https://phys.org/news/2026-12-shrew-rockies.html"
   },
   {
    "source": "Phys.org",
-   "title": "Removing short polymer chains helps organic semiconductors perform more consistently",
-   "summary": "Semiconductors are essential to modern electronics and are used in everything from mobile phones to solar cells. Most conventional semiconductors are made from silicon, and their production requires large amounts of ener...",
-   "link": "https://phys.org/news/2026-12-short-polymer-chains-semiconductors.html"
+   "title": "First images from Roman telescope foretell bright future",
+   "summary": "The first images from NASA's new flagship observatory, the Nancy Grace Roman Space Telescope, demonstrate how productive the telescope is going to be, according to a Cornell researcher who is leading part of the project.",
+   "link": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html"
+  },
+  {
+   "source": "BBC Science",
+   "title": "Wales' longest drought in 20 years comes to an end",
+   "summary": "Parts of the country were under drought status for a total of 148 days.",
+   "link": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Science",
    "title": "At least 21 killed by mudslide in Peruvian Andes",
    "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
    "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "source": "BBC Science",
-   "title": "Eight people die as floods hit Tanzania's main city",
-   "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-   "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Tech",
