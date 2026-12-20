@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:40:50.413912Z",
+ "updated": "2026-12-20T02:43:45.466627Z",
  "news": [
   {
    "source": "BBC World",
@@ -15,15 +15,15 @@
   },
   {
    "source": "NPR",
-   "title": "As in-laws take their property, these widows have no time to mourn",
-   "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
-   "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya"
+   "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+   "summary": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket"
   },
   {
    "source": "NPR",
-   "title": "High fuel costs are eating into city budgets, which has a domino effect",
-   "summary": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities"
+   "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+   "summary": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast"
   },
   {
    "source": "BBC Business",
@@ -41,15 +41,21 @@
  "science": [
   {
    "source": "Phys.org",
-   "title": "New shrew found hiding out in the Rockies",
-   "summary": "All of 3 inches (7.6 centimeters) from nose to rump and lighter than a nickel, a tiny new species of shrew has been found in the southern Rocky Mountains, the first land mammal discovered in the United States in nearly n...",
-   "link": "https://phys.org/news/2026-12-shrew-rockies.html"
+   "title": "Digital transformation together with eco-innovation improves company productivity",
+   "summary": "Digital transformation and sustainability are playing an increasingly important role in corporate strategies. However, most research analyzing their impact on productivity has examined these two factors separately. But w...",
+   "link": "https://phys.org/news/2026-12-digital-eco-company-productivity.html"
   },
   {
    "source": "Phys.org",
-   "title": "First images from Roman telescope foretell bright future",
-   "summary": "The first images from NASA's new flagship observatory, the Nancy Grace Roman Space Telescope, demonstrate how productive the telescope is going to be, according to a Cornell researcher who is leading part of the project.",
-   "link": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html"
+   "title": "Researchers develop new ways to understand binding in complex proteins",
+   "summary": "Amyloids, long chains of misfolded proteins associated with diseases like Alzheimer's, clump together to form plaques. These plaques can bind sugars, metals and proteins naturally found in the body, creating amyloid coro...",
+   "link": "https://phys.org/news/2026-12-ways-complex-proteins.html"
+  },
+  {
+   "source": "BBC Science",
+   "title": "Discovering birdsong's secret language during my painful year",
+   "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+   "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Science",
@@ -58,22 +64,16 @@
    "link": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "source": "BBC Science",
-   "title": "At least 21 killed by mudslide in Peruvian Andes",
-   "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-   "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+   "source": "BBC Tech",
+   "title": "I asked an AI bot to make my phone calls. Here's what happened",
+   "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Tech",
-   "title": "007 will return - James Bond game sequel revealed to be in the works",
-   "summary": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
-   "link": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "source": "BBC Tech",
-   "title": "We have never seen this many cyber-attacks. This is why they're happening",
-   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+   "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+   "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
