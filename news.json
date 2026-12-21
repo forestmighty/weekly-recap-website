@@ -1,55 +1,61 @@
 {
- "updated": "2026-12-21T02:58:50.562101Z",
+ "updated": "2026-12-21T13:45:01.415948Z",
  "news": [
   {
    "source": "BBC World",
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
-   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC World",
-   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-   "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-   "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+   "title": "Four Seasons singer Frankie Valli dies aged 92",
+   "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+   "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "NPR",
-   "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
-   "summary": "The actor pleaded for AI guardrails on Saturday Night Live. On Sunday, a Washington Post-Ipsos poll found that 70% of Americans believe AI could lead to a doomsday event.",
-   "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai"
+   "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
+   "summary": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent.",
+   "link": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent"
   },
   {
    "source": "NPR",
-   "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
-   "summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
-   "link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again"
+   "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+   "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
+   "link": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions"
   },
   {
    "source": "BBC Business",
-   "title": "I asked an AI bot to make my phone calls. Here's what happened",
-   "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
+   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Business",
-   "title": "Iran bans sale of GTA 6 over violence and nudity",
-   "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-   "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "science": [
   {
    "source": "Phys.org",
-   "title": "Q&A: How does a film crew's experience affect box office success—or failure?",
-   "summary": "In the classic hero's journey, a film's protagonist overcomes challenges, doubts and setbacks before breaking through even stronger than before. According to new research by faculty at Penn State and the University of Ca...",
-   "link": "https://phys.org/news/2026-12-qa-crew-affect-office-success.html"
+   "title": "AI uses dashcam footage to spot overlooked flooding in New York City",
+   "summary": "More than 100,000 New Yorkers live in areas at high risk of flooding that were overlooked by existing monitoring methods, according to a new study from Cornell researchers. The finding raises questions about how accurate...",
+   "link": "https://phys.org/news/2026-12-ai-dashcam-footage-overlooked-york.html"
   },
   {
    "source": "Phys.org",
-   "title": "Sugar transport in plants is key to crop yields and plant protection",
-   "summary": "How does sugar travel from a plant's leaves to its fruits, roots or tubers? The phloem is responsible for transporting nutrients. It carries energy-rich substances produced during photosynthesis to the plant's organs and...",
-   "link": "https://phys.org/news/2026-12-sugar-key-crop-yields.html"
+   "title": "AI tools catch 99% of suspected paper mill submissions but leave thousands of flags to review",
+   "summary": "Frontiers' benchmark of three AI-supported paper mill detection tools reveals strikingly limited overlap in how paper mill risk is identified, with just 5% of flagged manuscripts detected by all three tools. Combined, th...",
+   "link": "https://phys.org/news/2026-12-ai-tools-paper-mill-submissions.html"
+  },
+  {
+   "source": "BBC Science",
+   "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+   "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+   "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Science",
@@ -58,22 +64,16 @@
    "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "source": "BBC Science",
-   "title": "Storm to cause 'problems with Christmas travel' in the US",
-   "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
-   "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss"
+   "source": "BBC Tech",
+   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Tech",
-   "title": "I asked an AI bot to make my phone calls. Here's what happened",
-   "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "source": "BBC Tech",
-   "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-   "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-   "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
