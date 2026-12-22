@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T23:53:30.783591Z",
+ "updated": "2026-12-22T04:44:24.634450Z",
  "news": [
   {
    "source": "BBC World",
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+   "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
   },
   {
@@ -28,52 +28,52 @@
   {
    "source": "BBC Business",
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+   "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Business",
-   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-   "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "science": [
   {
    "source": "Phys.org",
-   "title": "An advance in electric ammonia production could help cut fertilizer emissions",
-   "summary": "Producing ammonia is an energy- and carbon-intensive process that consumes about 1.4% of the world's energy and accounts for about 2% of global greenhouse gas emissions every year.",
-   "link": "https://phys.org/news/2026-12-advance-electric-ammonia-production-fertilizer.html"
+   "title": "'Dumping carcasses of raw meat onto our table': What happened to mathematics in 2026",
+   "summary": "2026 has been a frighteningly eventful year for mathematics and artificial intelligence (AI). It started with excitement: a small flurry of new results proved with AI assistance.",
+   "link": "https://phys.org/news/2026-12-dumping-carcasses-raw-meat-table.html"
   },
   {
    "source": "Phys.org",
-   "title": "Silicone oil may influence how reliably disposable sensors detect antibiotics",
-   "summary": "Vancomycin is an antibiotic used to treat a range of serious bacterial infections, including those caused by methicillin-resistant Staphylococcus aureus. It is important to monitor the levels of vancomycin in the body, a...",
-   "link": "https://phys.org/news/2026-12-silicone-oil-reliably-disposable-sensors.html"
+   "title": "New tissue culture method sheds light on how trees make wood",
+   "summary": "Ginkgo trees have long been considered unique for being the last surviving members of a lineage older than flowering plants. But now, researchers from Japan have shown that these living fossils build their water-transpor...",
+   "link": "https://phys.org/news/2026-12-tissue-culture-method-trees-wood.html"
   },
   {
    "source": "BBC Science",
-   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-   "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-   "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss"
+   "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+   "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+   "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Science",
-   "title": "SpaceX successfully catches booster after Starship rocket launch",
-   "summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
-   "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss"
+   "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
+   "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
+   "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC Tech",
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Tech",
    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
    "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "source": "BBC Tech",
-   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-   "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
