@@ -1,79 +1,79 @@
 {
- "updated": "2026-12-22T04:44:24.634450Z",
+ "updated": "2026-12-22T13:08:17.027665Z",
  "news": [
   {
    "source": "BBC World",
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC World",
-   "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-   "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-   "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+   "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+   "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+   "link": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "NPR",
-   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-   "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
-   "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
+   "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+   "summary": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results.",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia"
   },
   {
    "source": "NPR",
-   "title": "2026: The images that stayed with us",
-   "summary": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.",
-   "link": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us"
+   "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+   "summary": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
+   "link": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents"
+  },
+  {
+   "source": "BBC Business",
+   "title": "UK government borrows less than expected in November",
+   "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+   "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Business",
    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "source": "BBC Business",
-   "title": "US passes bill to ban prediction market bets on death and war",
-   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "science": [
   {
    "source": "Phys.org",
-   "title": "'Dumping carcasses of raw meat onto our table': What happened to mathematics in 2026",
-   "summary": "2026 has been a frighteningly eventful year for mathematics and artificial intelligence (AI). It started with excitement: a small flurry of new results proved with AI assistance.",
-   "link": "https://phys.org/news/2026-12-dumping-carcasses-raw-meat-table.html"
+   "title": "Hotter and cooler temperatures determine when trees leaf and bloom",
+   "summary": "Deidre Jaeger biked around Boulder every spring for three years to document when crabapple trees bloomed in different areas of the city. Her research in tree phenology, the timing of biological events that happen each ye...",
+   "link": "https://phys.org/news/2026-12-hotter-cooler-temperatures-trees-leaf.html"
   },
   {
    "source": "Phys.org",
-   "title": "New tissue culture method sheds light on how trees make wood",
-   "summary": "Ginkgo trees have long been considered unique for being the last surviving members of a lineage older than flowering plants. But now, researchers from Japan have shown that these living fossils build their water-transpor...",
-   "link": "https://phys.org/news/2026-12-tissue-culture-method-trees-wood.html"
+   "title": "Euclid spots 10 possible new stellar streams in the Milky Way halo",
+   "summary": "When a small galaxy or a globular cluster of stars orbits a large galaxy, the larger galaxy's gravity slowly pulls the smaller object apart, and its stars get strung out into a long, thin trail called a stellar stream. A...",
+   "link": "https://phys.org/news/2026-12-euclid-stellar-streams-milky-halo.html"
   },
   {
    "source": "BBC Science",
-   "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-   "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-   "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+   "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+   "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Science",
-   "title": "Seven of the biggest scientific discoveries this year - and an exclusive reveal",
-   "summary": "From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.",
-   "link": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss"
+   "title": "'Extraordinary response' as charity raises £13m to save historic estate",
+   "summary": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
+   "link": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Tech",
-   "title": "US passes bill to ban prediction market bets on death and war",
-   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+   "title": "Major Xbox outage stops some gamers from logging in and playing games",
+   "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+   "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Tech",
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+   "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+   "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
