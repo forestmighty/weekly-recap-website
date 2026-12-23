@@ -1,79 +1,79 @@
 {
- "updated": "2026-12-23T03:55:39.415383Z",
+ "updated": "2026-12-23T12:50:43.643639Z",
  "news": [
   {
    "source": "BBC World",
    "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+   "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC World",
-   "title": "SpaceX makes historic double catch of Starship rocket",
-   "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-   "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "NPR",
-   "title": "CDC releases a measles-response plan, but it's short on specifics",
-   "summary": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics"
+   "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+   "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+   "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
   },
   {
    "source": "NPR",
-   "title": "OpenAI agents wrote poetry and organized a 'wedding'",
-   "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding"
+   "title": "Trump upended education in America. What can a new Congress do about it?",
+   "summary": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
+   "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress"
   },
   {
    "source": "BBC Business",
-   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-   "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
+   "title": "Pet owners given more information on vet costs as reforms kick in",
+   "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+   "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Business",
-   "title": "Festive 1p supermarket veg sale causes farmer fury",
-   "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-   "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
+   "title": "Why new US chip controls will be all but impossible to enforce",
+   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "science": [
   {
    "source": "Phys.org",
-   "title": "Testing a net-zero energy greenhouse concept for more sustainable agriculture",
-   "summary": "Having fresh fruits and vegetables on grocery shelves during winter carries a hidden energy cost. While greenhouses enable farmers to grow crops under controlled conditions throughout the year, maintaining suitable tempe...",
-   "link": "https://phys.org/news/2026-12-net-energy-greenhouse-concept-sustainable.html"
+   "title": "Japan's public statues reveal the politics behind national heroes",
+   "summary": "Public statues are familiar features of parks, squares and streets, but the stories they tell about the past are rarely neutral. Monuments to historical figures can present simplified accounts of national history as if t...",
+   "link": "https://phys.org/news/2026-12-japan-statues-reveal-politics-national.html"
   },
   {
    "source": "Phys.org",
-   "title": "Aluminum catalyst builds unusually long chains in recyclable sulfur-containing plastics",
-   "summary": "Researchers at the University of Bayreuth and the Karlsruhe Institute of Technology (KIT) have discovered a way to produce sulfur-containing plastics with particularly long polymer chains using an aluminum catalyst. This...",
-   "link": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html"
+   "title": "Parents' aspirations for sons vary by birth order, even where college is the prevailing ideal in rural Philippines",
+   "summary": "In the Philippines, girls outperform boys on several indicators of educational participation and achievement, contrasting with the longstanding emphasis on barriers to girls' education in international development discou...",
+   "link": "https://phys.org/news/2026-12-parents-aspirations-sons-vary-birth.html"
   },
   {
    "source": "BBC Science",
-   "title": "Severe weather threatens busy US holiday travel",
-   "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-   "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss"
+   "title": "Dozens killed in second deadly mudslide in Peru in a week",
+   "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+   "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Science",
-   "title": "SpaceX completes first full recovery of Starship rocket",
-   "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-   "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss"
+   "title": "Final supermoon of 2026 to brighten UK skies tonight",
+   "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
+   "link": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Tech",
-   "title": "Why TV prices are beating inflation",
-   "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+   "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+   "summary": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents.",
+   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Tech",
-   "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-   "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-   "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss"
+   "title": "Why new US chip controls will be all but impossible to enforce",
+   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
