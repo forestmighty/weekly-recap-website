@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T22:36:48.534663Z",
+ "updated": "2026-12-23T03:55:39.415383Z",
  "news": [
   {
    "source": "BBC World",
-   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
   },
@@ -27,29 +27,29 @@
   },
   {
    "source": "BBC Business",
-   "title": "Festive 1p supermarket veg sale causes farmer fury",
-   "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-   "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
+   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+   "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Business",
-   "title": "China and EU criticise US move to restrict AI chip exports",
-   "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+   "title": "Festive 1p supermarket veg sale causes farmer fury",
+   "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+   "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "science": [
   {
    "source": "Phys.org",
-   "title": "A metal-free organic phosphor's blue glow fades on a microsecond scale",
-   "summary": "A simple molecular design rule, discovered by a research team led by University of Michigan Engineering and Ajou University, yielded a blue, metal-free organic phosphor able to fade within microseconds.",
-   "link": "https://phys.org/news/2026-12-metal-free-phosphor-blue-microsecond.html"
+   "title": "Testing a net-zero energy greenhouse concept for more sustainable agriculture",
+   "summary": "Having fresh fruits and vegetables on grocery shelves during winter carries a hidden energy cost. While greenhouses enable farmers to grow crops under controlled conditions throughout the year, maintaining suitable tempe...",
+   "link": "https://phys.org/news/2026-12-net-energy-greenhouse-concept-sustainable.html"
   },
   {
    "source": "Phys.org",
-   "title": "'Contrail predictor' could help reduce global warming from flights",
-   "summary": "A new \"contrail predictor\" could help reduce the amount of global warming caused by air travel.",
-   "link": "https://phys.org/news/2026-12-contrail-predictor-global-flights.html"
+   "title": "Aluminum catalyst builds unusually long chains in recyclable sulfur-containing plastics",
+   "summary": "Researchers at the University of Bayreuth and the Karlsruhe Institute of Technology (KIT) have discovered a way to produce sulfur-containing plastics with particularly long polymer chains using an aluminum catalyst. This...",
+   "link": "https://phys.org/news/2026-12-aluminum-catalyst-unusually-chains-recyclable.html"
   },
   {
    "source": "BBC Science",
@@ -59,21 +59,21 @@
   },
   {
    "source": "BBC Science",
-   "title": "SpaceX makes historic double catch of Starship rocket",
+   "title": "SpaceX completes first full recovery of Starship rocket",
    "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-   "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+   "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC Tech",
+   "title": "Why TV prices are beating inflation",
+   "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Tech",
    "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
    "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
    "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "source": "BBC Tech",
-   "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-   "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
