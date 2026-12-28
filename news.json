@@ -1,67 +1,67 @@
 {
- "updated": "2026-12-28T03:47:21.323794Z",
+ "updated": "2026-12-28T15:01:38.501312Z",
  "news": [
   {
    "source": "BBC World",
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+   "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+   "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+   "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC World",
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "NPR",
-   "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-   "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and se...",
-   "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+   "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
+   "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
+   "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel"
   },
   {
    "source": "NPR",
-   "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-   "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
-   "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+   "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+   "summary": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal.",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips"
+  },
+  {
+   "source": "BBC Business",
+   "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+   "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Business",
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "source": "BBC Business",
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "science": [
   {
    "source": "Phys.org",
-   "title": "Kea parrots and dolphins may use play calls to express joy beyond play",
-   "summary": "Research from the \"Joyful by Nature\" project compares expressions of joy in three distantly related, socially complex species. The study, published in the Proceedings of the National Academy of Sciences, is led by resear...",
-   "link": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html"
+   "title": "Scientists predict magnetic structure of materials for spintronics",
+   "summary": "Researchers from Tokyo Metropolitan University and their collaborators have created a computational approach applying a new theoretical framework to predict the direction of spins in magnetic materials. Using \"spin space...",
+   "link": "https://phys.org/news/2026-12-scientists-magnetic-materials-spintronics.html"
   },
   {
    "source": "Phys.org",
-   "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
-   "summary": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
-   "link": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html"
+   "title": "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy",
+   "summary": "In a new study led by Hiroto Yanagisawa of the University of Tokyo, astronomers spotted two faint little red dots just 150 parsecs (about 490 light-years) apart. Nicknamed \"Red Eyes,\" the pair is located in a galaxy seen...",
+   "link": "https://phys.org/news/2026-12-red-eyes-faint-dots-ordinary.html"
+  },
+  {
+   "source": "BBC Science",
+   "title": "'Fireball' meteor shower to end the year and start 2027",
+   "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
+   "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Science",
    "title": "US northeast braces for another powerful winter storm",
    "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
    "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "source": "BBC Science",
-   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-   "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-   "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Tech",
