@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-29T01:21:00.572613Z",
+ "updated": "2026-12-29T14:10:23.102267Z",
  "news": [
+  {
+   "source": "BBC World",
+   "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+   "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+   "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+  },
   {
    "source": "BBC World",
    "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
@@ -8,48 +14,48 @@
    "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
   },
   {
-   "source": "BBC World",
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+   "source": "NPR",
+   "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+   "summary": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
+   "link": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code"
   },
   {
    "source": "NPR",
-   "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-   "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bri...",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
+   "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+   "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
   },
   {
-   "source": "NPR",
-   "title": "Cuba vows defiance after U.S. military strikes",
-   "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes"
+   "source": "BBC Business",
+   "title": "Discount retailer Poundstretcher on brink of administration",
+   "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+   "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Business",
    "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
    "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
    "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "source": "BBC Business",
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "science": [
   {
    "source": "Phys.org",
-   "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
-   "summary": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led by Professor Yang Liangbao from the Hefei ...",
-   "link": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html"
+   "title": "Waste sheep blood could give traditional lime mortars a water-resistant makeover",
+   "summary": "Standing tall in Rome, China, Egypt and other parts of the world are examples of human architecture that predate modern cement and synthetic additives by centuries. Ancient masons were masters of mixing unassuming, natur...",
+   "link": "https://phys.org/news/2026-12-sheep-blood-traditional-lime-mortars.html"
   },
   {
    "source": "Phys.org",
-   "title": "The Double Cluster in Perseus isn't a true binary after all",
-   "summary": "For decades before the Gaia era, the Double Cluster in Perseus—h and χ Persei (NGC 869 and NGC 884)—was the only known example of a binary open cluster. If you look up between Perseus and Cassiopeia on a clear, dark nigh...",
-   "link": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html"
+   "title": "The history of eating humble pie: Nothing got thrown away after a medieval Christmas feast",
+   "summary": "In the U.K., the equivalent of 7.5 million mince pies, 17.2 million Brussels sprouts and 11.3 million roasted potatoes is thrown away over the Christmas period each year. Wasted food amounts to some 4.2 million Christmas...",
+   "link": "https://phys.org/news/2026-12-history-humble-pie-thrown-medieval.html"
+  },
+  {
+   "source": "BBC Science",
+   "title": "Cushendun teenager joins project to save hometown coastline",
+   "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
+   "link": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Science",
@@ -58,22 +64,16 @@
    "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "source": "BBC Science",
-   "title": "US northeast braces for another powerful winter storm",
-   "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-   "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
+   "source": "BBC Tech",
+   "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+   "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+   "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Tech",
    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
    "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "source": "BBC Tech",
-   "title": "Indian courts have more than 50 million pending cases - can AI help?",
-   "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
-   "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
