@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T15:01:38.501312Z",
+ "updated": "2026-12-29T01:21:00.572613Z",
  "news": [
   {
    "source": "BBC World",
-   "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-   "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-   "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+   "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+   "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+   "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC World",
@@ -15,15 +15,15 @@
   },
   {
    "source": "NPR",
-   "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
-   "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
-   "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel"
+   "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+   "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bri...",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
   },
   {
    "source": "NPR",
-   "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
-   "summary": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal.",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips"
+   "title": "Cuba vows defiance after U.S. military strikes",
+   "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes"
   },
   {
    "source": "BBC Business",
@@ -41,15 +41,15 @@
  "science": [
   {
    "source": "Phys.org",
-   "title": "Scientists predict magnetic structure of materials for spintronics",
-   "summary": "Researchers from Tokyo Metropolitan University and their collaborators have created a computational approach applying a new theoretical framework to predict the direction of spins in magnetic materials. Using \"spin space...",
-   "link": "https://phys.org/news/2026-12-scientists-magnetic-materials-spintronics.html"
+   "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
+   "summary": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led by Professor Yang Liangbao from the Hefei ...",
+   "link": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html"
   },
   {
    "source": "Phys.org",
-   "title": "Red Eyes: Two faint little red dots may be hiding in an ordinary early galaxy",
-   "summary": "In a new study led by Hiroto Yanagisawa of the University of Tokyo, astronomers spotted two faint little red dots just 150 parsecs (about 490 light-years) apart. Nicknamed \"Red Eyes,\" the pair is located in a galaxy seen...",
-   "link": "https://phys.org/news/2026-12-red-eyes-faint-dots-ordinary.html"
+   "title": "The Double Cluster in Perseus isn't a true binary after all",
+   "summary": "For decades before the Gaia era, the Double Cluster in Perseus—h and χ Persei (NGC 869 and NGC 884)—was the only known example of a binary open cluster. If you look up between Perseus and Cassiopeia on a clear, dark nigh...",
+   "link": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html"
   },
   {
    "source": "BBC Science",
