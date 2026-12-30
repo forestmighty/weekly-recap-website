@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:55:40.805371Z",
+ "updated": "2026-12-30T04:00:23.893364Z",
  "news": [
   {
    "source": "BBC World",
@@ -9,21 +9,21 @@
   },
   {
    "source": "BBC World",
-   "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-   "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-   "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
+   "title": "Cuba backlash puts distance between US and European allies",
+   "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+   "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "NPR",
+   "title": "UN Condemns U.S. Strikes while Miami cheers",
+   "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+   "link": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers"
   },
   {
    "source": "NPR",
    "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
    "summary": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
    "link": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk"
-  },
-  {
-   "source": "NPR",
-   "title": "Life goes on in Havana the day after",
-   "summary": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
-   "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes"
   },
   {
    "source": "BBC Business",
@@ -33,27 +33,27 @@
   },
   {
    "source": "BBC Business",
-   "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-   "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "science": [
   {
    "source": "Phys.org",
-   "title": "Climate warming reshapes soil organic carbon composition, global study finds",
-   "summary": "Climate warming can alter the composition of soil organic carbon (SOC), even when changes in total SOC stocks remain relatively small, according to a global synthesis of field warming experiments. The study was published...",
-   "link": "https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html"
+   "title": "Astronomers just doubled the number of known transiting exocomet systems",
+   "summary": "Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we've been able to detect t...",
+   "link": "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html"
   },
   {
    "source": "Phys.org",
-   "title": "Why E.T. might use galactic stellar beacons to attract attention",
-   "summary": "The idea that advanced technological civilizations deliberately pollute their own stars to attract attention at great distances—like lost souls sending smoke signals—has been around for decades now.",
-   "link": "https://phys.org/news/2026-12-galactic-stellar-beacons-attention.html"
+   "title": "How white dwarf magnetism could power alien habitability",
+   "summary": "The criteria for planetary habitability have considerably shifted in the last few decades. For the longest time, scientists theorized that a planet's orbit within a star's habitable zone—the region where temperatures are...",
+   "link": "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html"
   },
   {
    "source": "BBC Science",
-   "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+   "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
    "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
    "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
   },
@@ -65,15 +65,15 @@
   },
   {
    "source": "BBC Tech",
-   "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-   "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
-   "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Tech",
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+   "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+   "summary": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+   "link": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
