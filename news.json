@@ -1,67 +1,67 @@
 {
- "updated": "2026-12-31T13:38:05.344238Z",
+ "updated": "2026-12-31T22:55:23.944383Z",
  "news": [
   {
    "source": "BBC World",
-   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-   "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
-   "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+   "title": "'The toughest year for Cubans' - BBC reports from Havana",
+   "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+   "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC World",
-   "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-   "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-   "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+   "title": "Trump says US working to get stranded Americans out of Cuba",
+   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "NPR",
-   "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-   "summary": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
-   "link": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker"
+   "title": "2026 was the year that AI became impossible to ignore",
+   "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai"
   },
   {
    "source": "NPR",
-   "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-   "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+   "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+   "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
+   "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing"
+  },
+  {
+   "source": "BBC Business",
+   "title": "Why has the US banned Chinese cars?",
+   "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Business",
    "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
    "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
    "link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "source": "BBC Business",
-   "title": "Household energy bills forecast to fall in spring - but by just 1%",
-   "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-   "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "science": [
   {
    "source": "Phys.org",
-   "title": "How deep can it go? New model follows 'bottomless' grooves in freezing materials",
-   "summary": "When a molten alloy freezes, the boundary between solid and liquid does not always stay flat. It can break up into rows of tiny \"fingers\" with narrow, liquid-filled grooves between them. In experiments on transparent all...",
-   "link": "https://phys.org/news/2026-12-deep-bottomless-grooves-materials.html"
+   "title": "Turning plants into efficient biofactories",
+   "summary": "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considerable potential for using plants as produc...",
+   "link": "https://phys.org/news/2026-12-efficient-biofactories.html"
   },
   {
    "source": "Phys.org",
-   "title": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
-   "summary": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although...",
-   "link": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html"
+   "title": "California storms force Rose Parade delay as worst yet to come",
+   "summary": "Heavy rains and blinding mountain blizzards were slamming wide swaths of California on Wednesday, storms that threatened to dampen the New Year's holiday as organizers postponed the state's iconic Rose Parade.",
+   "link": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html"
   },
   {
    "source": "BBC Science",
-   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-   "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
-   "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+   "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+   "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+   "link": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Science",
-   "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-   "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-   "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+   "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Tech",
