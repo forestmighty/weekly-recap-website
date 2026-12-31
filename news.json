@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:45:50.250017Z",
+ "updated": "2026-12-31T04:11:59.580966Z",
  "news": [
   {
    "source": "BBC World",
@@ -33,12 +33,18 @@
   },
   {
    "source": "BBC Business",
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-   "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+   "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+   "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+   "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
   }
  ],
  "science": [
+  {
+   "source": "Phys.org",
+   "title": "Study identifies invasive plants that can intensify wildfires in Chile",
+   "summary": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, i...",
+   "link": "https://phys.org/news/2026-12-invasive-wildfires-chile.html"
+  },
   {
    "source": "Phys.org",
    "title": "Microscopic tooth marks reveal mixed diet of mysterious extinct South African caprin",
@@ -46,34 +52,28 @@
    "link": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html"
   },
   {
-   "source": "Phys.org",
-   "title": "A simple model could explain why some plant roots grow in waves",
-   "summary": "As plants develop, their roots do not always grow straight downward. Instead, some roots follow wavy paths, changing directions often as they grow. The reasons why these wavy roots emerge in some plants but not others ar...",
-   "link": "https://phys.org/news/2026-12-simple-roots.html"
-  },
-  {
    "source": "BBC Science",
-   "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
-   "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
-   "link": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "source": "BBC Science",
-   "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-   "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC Science",
+   "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+   "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+   "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "source": "BBC Tech",
+   "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+   "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+   "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Tech",
    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
    "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
    "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "source": "BBC Tech",
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-   "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
   }
  ]
 }

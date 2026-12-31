@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:45:51.662116Z",
+ "updated": "2026-12-31T04:12:00.082348Z",
  "games": [
   {
    "id": "epic-bc46e442de0b4d2aaf317a947e1c0ce1",
@@ -22,17 +22,6 @@
    "start": "2026-12-30T16:00:00.000Z",
    "end": "2026-12-31T16:00:00.000Z",
    "link": "https://store.epicgames.com/en-US/p/another-crabs-treasure-643c46"
-  },
-  {
-   "id": "steam-3716",
-   "platform": "Steam",
-   "title": "Dwarven Realms Key Giveaway",
-   "status": "Free now",
-   "worth": "$9.99",
-   "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg",
-   "start": "2026-07-16 13:15:06",
-   "end": "",
-   "link": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway"
   }
  ]
 }
