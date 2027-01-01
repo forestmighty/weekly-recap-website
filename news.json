@@ -1,44 +1,50 @@
 {
- "updated": "2027-01-01T04:30:15.956208Z",
+ "updated": "2027-01-01T14:06:57.614608Z",
  "news": [
   {
    "source": "BBC World",
-   "title": "At least 60 dead after avalanche buries Kashmir village",
-   "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+   "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+   "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC World",
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+   "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+   "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "NPR",
-   "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
-   "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+   "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+   "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+   "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
   },
   {
    "source": "NPR",
-   "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
-   "summary": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects"
+   "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+   "summary": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+   "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
+  },
+  {
+   "source": "BBC Business",
+   "title": "Energy bills rise for millions as price cap jumps by 26%",
+   "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Business",
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "source": "BBC Business",
-   "title": "Why has the US banned Chinese cars?",
-   "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-   "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
   }
  ],
  "science": [
+  {
+   "source": "Phys.org",
+   "title": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
+   "summary": "For more than a century, chemists who use electricity to drive chemical reactions have relied primarily on direct current (DC), in which electricity flows in one direction and each electrode maintains a fixed role. More ...",
+   "link": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html"
+  },
   {
    "source": "Phys.org",
    "title": "Turning plants into efficient biofactories",
@@ -46,22 +52,16 @@
    "link": "https://phys.org/news/2026-12-efficient-biofactories.html"
   },
   {
-   "source": "Phys.org",
-   "title": "California storms force Rose Parade delay as worst yet to come",
-   "summary": "Heavy rains and blinding mountain blizzards were slamming wide swaths of California on Wednesday, storms that threatened to dampen the New Year's holiday as organizers postponed the state's iconic Rose Parade.",
-   "link": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html"
+   "source": "BBC Science",
+   "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+   "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+   "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Science",
-   "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
-   "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
-   "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "source": "BBC Science",
-   "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-   "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-   "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+   "title": "Storm Eric brings snow and ice warnings for parts of UK",
+   "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+   "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
   },
   {
    "source": "BBC Tech",
